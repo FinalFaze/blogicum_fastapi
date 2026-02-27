@@ -7,7 +7,6 @@ pip install -U pip
 pip install -e .
 
 cp .env.example .env
-# поправь DATABASE_URL при необходимости
 
 uvicorn app.main:app --reload
 ```
